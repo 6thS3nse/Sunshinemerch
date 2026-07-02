@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cute T-shirts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"
+        onerror="console.error('tsParticles failed to load from CDN — check your internet connection or ad-blocker')"></script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <span class="nav-logo">🔆 sunshine merch</span>
+            <button class="cart-btn" id="cartBtn">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                Cart
+                <span class="cart-badge" id="cartBadge">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-inner">
+            <p class="hero-eyebrow">✿ handpicked drops ✿</p>
+            <h1 class="hero-title">Cute t-shirts for<br><span class="accent">cute people</span></h1>
+            <p class="hero-sub">Cozy fits with cute art. Free shipping on orders over $60.</p>
+            <a href="#shop" class="btn-primary">Shop the drop ↓</a>
+        </div>
+        <div class="hero-deco">
+            <div class="deco-blob blob-1"></div>
+            <div class="deco-blob blob-2"></div>
+        </div>
+    </header>
+
+    <section id="shop" class="shop">
+        <div class="shop-inner">
+            <aside class="sidebar">
+                <p class="sidebar-title">Categories</p>
+                <ul class="sidebar-list">
+                    <li><button class="sidebar-btn active" data-cat="all">✦ All</button></li>
+                    <li><button class="sidebar-btn" data-cat="tshirts">👕 T-Shirts</button></li>
+                    <li><button class="sidebar-btn" data-cat="jackets">🧥 Jackets</button></li>
+                    <li><button class="sidebar-btn" data-cat="pants">👖 Pants</button></li>
+                </ul>
+            </aside>
+            <div class="shop-main">
+                <h2 class="section-heading" id="sectionHeading">✦ All items</h2>
+                <div class="product-grid" id="productGrid"></div>
+                <p class="empty-cat" id="emptyCat" style="display:none">Nothing here yet — check back soon! 🌸</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="banner">
+        <div class="banner-inner">
+            <span>🌸 free shipping over $60</span>
+            <span>·</span>
+            <span>🌿 sustainably made</span>
+            <span>·</span>
+            <span>🐰 new drops weekly</span>
+        </div>
+    </section>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>Your cart 🛒</h2>
+            <button class="close-btn" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="cart-empty">Nothing here yet!<br><span>Go pick something cute 🌸</span></p>
+        </div>
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-total-row">
+                <span>Total</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+            <button class="btn-primary checkout-btn">Checkout →</button>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast"></div>
+
+    <footer class="footer">
+        <p>🐰 Cozy toasts — made with love & soft cotton</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
